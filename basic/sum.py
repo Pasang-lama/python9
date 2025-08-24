@@ -1,0 +1,1 @@
+# To find the sum of first 100 integers.

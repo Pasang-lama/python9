@@ -1,0 +1,8 @@
+ram | M
+shyam | M
+hari | M
+sita | F
+gita  | F
+rita | F
+nita | F
+
